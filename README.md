@@ -137,6 +137,4 @@ This project demonstrates how NLP techniques can be applied to analyze employee 
 
 ---
 
-## 👤 Author
-
-**[Your Full Name]**
+## BY: ESHA SHAHID
